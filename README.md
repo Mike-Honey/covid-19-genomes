@@ -141,7 +141,7 @@ International data on COVID-19 genomic sequencing, for analysis and reporting on
 
 Global data gathered from [GISAID](https://gisaid.org). Sequence data is processed through the [Nextclade](https://nextclade.org) CLI to produce the generally preferred Nextclade Lineage classifications.
 
-I'm mainly following the visualisation style I first saw presented by [Trevor Bedford](https://twitter.com/trvrb/status/1392132870064381956?s=20). The main feature are clean, simple line charts, filtered by default to the top 7 series in the selected data. For each chart point, the frequency of that lineage in the last 7 days is calculated, always comparing to all the sequencing data available for that country/location.
+I'm mainly following the visualisation style I first saw presented by [Trevor Bedford](https://threadreaderapp.com/thread/1392132870064381956.html). The main feature are clean, simple line charts, filtered by default to the top 7 series in the selected data. For each chart point, the frequency of that lineage in the last 7 days is calculated, always comparing to all the sequencing data available for that country/location.
 
 Other pages presented include showing a single Lineage by Country or by Location.  The top 7 lineages in the selected Continent/Countries/Locations will be shown, with frequency calculated as above.
 
